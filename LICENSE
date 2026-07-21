@@ -1,0 +1,29 @@
+Copyright (c) 2026 CGAlchemist. All rights reserved.
+
+This software and its source code are proprietary and confidential.
+
+No permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense, or sell copies of this software or its source code, in whole or in
+part, without the prior written permission of the copyright holder.
+
+Distributed application binaries are licensed to end users for personal and
+internal business use only. Reverse engineering, decompilation, or
+disassembly of those binaries is not permitted except to the extent that such
+activity is expressly permitted by applicable law notwithstanding this
+limitation.
+
+Versions of this software previously published under the MIT License remain
+available under that license. This notice governs all versions released on or
+after the date of this file.
+
+Third-party components obtained, downloaded, or invoked by this software —
+including but not limited to ComfyUI, MLX, ltx-2-mlx, mflux, ffmpeg, and any
+model weights — are covered by their own licenses, not by this one.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
